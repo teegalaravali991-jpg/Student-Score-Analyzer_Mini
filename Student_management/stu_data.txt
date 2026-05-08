@@ -1,0 +1,10 @@
+Name: ravali
+Roll no: 1
+computer -> 91
+english -> 98
+---------------------------
+Name: sai
+Roll no: 2
+computers -> 98
+english -> 94
+---------------------------
